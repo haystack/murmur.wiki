@@ -4,3 +4,8 @@ Django works through a “Model View Template”: HTTP requests are invoked by w
 
 When finding a specific function in a specific file, it is ideal to start at [urls.py](https://github.com/haystack/murmur/blob/master/http_handler/urls.py) to find the request responsible, and part from there.
 
+# Codebase Walkthrough
+
+<figure class="video_container">
+  <iframe src="https://www.dropbox.com/s/sukpo1hthowyi6f/Murmur%20Wiki%20Video%201.mp4?dl=0" frameborder="0" allowfullscreen="true"> </iframe>
+</figure>
